@@ -8,8 +8,8 @@ Welcome to the Fetchr wiki!
       i.	Nodejs can be installed following these steps
          •	Go to the browser https://nodejs.org/en/download/
          •	For windows, run the Nodej.js.msi and follow the steps needed to install
-            	To verify the installation run node -v in your terminal once the installation is done
-            	To update the version of npm run npm install npm --global
+            * 	To verify the installation run node -v in your terminal once the installation is done
+            *   To update the version of npm run npm install npm --global
       ii.	Install npm
             •	npm is installed and is distributed with Node.js- which means that when you download Node.js,
                 you automatically get npm installed on your computer.
@@ -22,9 +22,9 @@ Welcome to the Fetchr wiki!
             	. https://developer.apple.com/xcode/downloads/
 
          •	Homebrew
-            	 a package manager for the Mac that makes installing most open source sofware (like Node) 
+            * 	 a package manager for the Mac that makes installing most open source sofware (like Node) 
                  as simple as writing brew install node
-            	To install Homebrew just open Terminal and type ruby 
+            * 	To install Homebrew just open Terminal and type ruby 
                 o  -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
                    You’ll see messages in the Terminal explaining what you need to do to complete the installation
                    process.
@@ -38,7 +38,8 @@ Welcome to the Fetchr wiki!
    b.	For Mac
       i.	Use the following link
   
- https://geeksww.com/tutorials/database_management_systems/mysql/installation/how_to_download_and_install_mysql_on_mac_os_x.php 
+ https://geeksww.com/tutorials/database_management_systems/mysql/installation/how_to_download_and_install_mysql_on_mac_os_
+x.php 
          •	Download MySQL for OS X
          •	Unpack downloaded .dmg file
          •	Install MySQL from downloaded file
