@@ -1,10 +1,11 @@
 Welcome to the Fetchr wiki!
 
-1.	Node Js and npm
-   a.	For the network application we chose to use NodeJS2 because it comes with a lot of free packages and comes with 
+# 	Node Js and npm
+
+*  For the network application we chose to use NodeJS2 because it comes with a lot of free packages and comes with 
         npm which makes it easy for JavaScript developers to share and reuse code and makes it easy to update the code 
-        that you’re sharing, so you can build amazing things. 
-   b.	Download for Windows
+        that you’re sharing, so you can build amazing things.
+   ##  	Download for Windows
       i.	Nodejs can be installed following these steps
          •	Go to the browser https://nodejs.org/en/download/
          •	For windows, run the Nodej.js.msi and follow the steps needed to install
