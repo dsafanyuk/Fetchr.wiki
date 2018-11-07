@@ -1,11 +1,6 @@
 1.  Node Js and npm
 
-    1.  For the network application we chose to use NodeJS2 because it comes
-        with a lot of free packages and comes with npm which makes it easy for
-        JavaScript developers to share and reuse code and makes it easy to
-        update the code that you’re sharing, so you can build amazing things.
-
-    2.  Download for Windows
+    1.  Download for Windows
 
         1.  Nodejs can be installed following these steps
 
@@ -25,7 +20,7 @@
                 that when you download Node.js, you automatically get npm
                 installed on your computer.
 
-    3.  Download for Mac
+    2.  Download for Mac
 
         1.  Before you can install Node, you’ll need to have two other
             applications, Xcode and Homebrew. once you’ve got these on your
