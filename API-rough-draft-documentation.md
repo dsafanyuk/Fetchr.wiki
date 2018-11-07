@@ -98,7 +98,7 @@
 
 5.  To run the API you run the following commands
 
-    1.  cd fetcher
+    1.  cd fetchr
 
     2.  cd api
 
