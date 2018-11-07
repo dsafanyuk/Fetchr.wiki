@@ -96,16 +96,6 @@
 
         \$ git clone https://github.com/Dsafanyuk/Fetchr.git
 
-5.  To run the API you run the following commands
-
-    1.  cd fetchr
-
-    2.  cd api
-
-    3.  npm install
-
-    4.  node app.js
-
-    5. To start the server you should run this command
-
-        - npm start
+from there you can learn how [to start the api](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-API)
+or
+learn how to [to start the frontend](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-Frontend)
