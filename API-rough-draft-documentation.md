@@ -91,6 +91,6 @@
 
         \$ git clone https://github.com/Dsafanyuk/Fetchr.git
 
-from there you can learn how [to start the api](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-API)
-or
-learn how to [to start the frontend](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-Frontend)
+        from there you can learn how [to start the api](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-API)
+        or
+        learn how to [to start the frontend](https://github.com/Dsafanyuk/Fetchr/wiki/How-to-run-the-Frontend)
