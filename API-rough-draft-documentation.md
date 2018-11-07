@@ -105,3 +105,7 @@
     3.  npm install
 
     4.  node app.js
+
+    5. To start the server you should run this command
+
+        - npm start
