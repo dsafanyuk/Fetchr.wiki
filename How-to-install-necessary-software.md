@@ -60,7 +60,6 @@
     2.  For Mac
 
         1.  Use the following link
-            <https://geeksww.com/tutorials/database_management_systems/mysql/installation/how_to_download_and_install_mysql_on_mac_os_x.php>
 
             -   Download MySQL for OS X
 
